@@ -1,5 +1,5 @@
-const C='fz-ec0e15b28b';
-self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(['./','app.ar.js?v=a96d6f22','app.en.js?v=a96d6f22','manifest.webmanifest','icon-192.png'])).then(()=>self.skipWaiting())));
+const C='fz-1c9441f5c5';
+self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(['./','app.ar.js?v=cad7ce96','app.en.js?v=cad7ce96','manifest.webmanifest','icon-192.png'])).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET')return;
  if(r.mode==='navigate')return e.respondWith(fetch(r).then(x=>{if(x.ok){const y=x.clone();caches.open(C).then(c=>c.put('./',y))}return x}).catch(()=>caches.match('./')));
