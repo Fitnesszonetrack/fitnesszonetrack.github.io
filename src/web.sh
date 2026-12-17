@@ -13,15 +13,22 @@ s=s.replace('<style>','''<meta name="description" content="Fitness Zone Track: Ù
 <link rel="apple-touch-icon" href="icon-180.png">
 <script>window.FZ_WEB=1</script>
 <style>''',1).replace('width=device-width,initial-scale=1"','width=device-width,initial-scale=1,viewport-fit=cover"',1)
+import subprocess,hashlib
+print(subprocess.run(['python3','en.py'],capture_output=True,text=True))
+h=hashlib.sha1(open('web/app.ar.js','rb').read()+open('web/app.en.js','rb').read()).hexdigest()[:8]
+i=s.index('<script>{const WEB')
+s=s[:i]+"<script>{let l='ar';try{l=localStorage.getItem('fz-lang')==='en'?'en':'ar'}catch{}if(l==='en'){document.documentElement.lang='en';document.documentElement.dir='ltr'}document.write('<script src=\"app.'+l+'.js?v="+h+"\"><\\/script>')}</script></body></html>"
 open('web/index.html','w').write(s)
+open('web/.v','w').write(h)
 P
 cat > web/manifest.webmanifest <<'M'
 {"name":"Fitness Zone Track","short_name":"Fitness Zone Track","id":"./","start_url":"./","scope":"./","display":"standalone","lang":"ar","dir":"rtl","background_color":"#c62f1b","theme_color":"#c62f1b","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
 M
+H=$(cat web/.v); rm web/.v
 V=$(sha1sum web/index.html | cut -c1-10)
 cat > web/sw.js <<J
 const C='fz-$V';
-self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(['./','manifest.webmanifest','icon-192.png'])).then(()=>self.skipWaiting())));
+self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(['./','app.ar.js?v=$H','app.en.js?v=$H','manifest.webmanifest','icon-192.png'])).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET')return;
  if(r.mode==='navigate')return e.respondWith(fetch(r).then(x=>{if(x.ok){const y=x.clone();caches.open(C).then(c=>c.put('./',y))}return x}).catch(()=>caches.match('./')));

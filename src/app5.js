@@ -10,7 +10,7 @@ function render(keep){if(PL)return;if(mode==='load'&&scr!=='pick'||scr==='splash
   else if(setup){if(!W)W=DEF();$('#app').innerHTML=fem(step&&!W.cok?vCons():vWelcome())}
   if(!pick&&!setup&&!gate){const tab=v=>`<a href="#${v[0]}" ${V.view===v[0]?'aria-current="page"':''}>${ic(v[2])}${v[1]}</a>`;$('#nav').innerHTML=VIEWS.map(v=>`<a href="#${v[0]}" ${V.view===v[0]?'aria-current="page"':''}>${v[1]}</a>`).join('');$('#tabs').innerHTML=tab(VIEWS[0])+tab(VIEWS[1])+`<button data-a="quick" aria-label="تسجيل سريع">${ic('plus')}</button>`+tab(VIEWS[2])+tab(VIEWS[4]);
    $('#acts').innerHTML=`<button class="ib" data-a="addP" aria-label="إضافة حساب" title="إضافة حساب">${ic('user')}</button><button class="ib" data-a="account" aria-label="حساب ${esc(P().name)}">${avat(P().name,pid||'0')}</button><button class="ib mob" data-a="menu" aria-label="كل الأقسام">${ic('menu')}</button>`;if(!lg)$('#app').innerHTML=fem((held()&&['today','plan','reports','progress'].includes(V.view)?vHold:VF[V.view])())}
-  $('#app').insertAdjacentHTML('beforeend',`<footer class="cpy ${bare?'w':''}"><span class="lgl"><a href="#legal-privacy">الخصوصية</a> <a href="#legal-terms">الشروط</a> <a href="#legal-disclaimer">إخلاء المسؤولية</a></span>${bare?'':'<span class="lgn">تقديرات عامة للتثقيف واللياقة، وليست وصفة طبية.</span>'}جميع الحقوق محفوظة <bdi dir="ltr">© ${new Date().getFullYear()} Khaled Alhamri</bdi></footer>`)
+  $('#app').insertAdjacentHTML('beforeend',`<footer class="cpy ${bare?'w':''}"><span class="lgl"><a href="#legal-privacy">الخصوصية</a> <a href="#legal-terms">الشروط</a> <a href="#legal-disclaimer">إخلاء المسؤولية</a>${langBtn('lnk')}</span>${bare?'':'<span class="lgn">تقديرات عامة للتثقيف واللياقة، وليست وصفة طبية.</span>'}جميع الحقوق محفوظة <bdi dir="ltr">© ${new Date().getFullYear()} Khaled Alhamri</bdi></footer>`)
   drawAll();if(keep)scrollTo(0,y);if(!off&&!lg&&!held()&&V.view==='reports')setTimeout(preview,30)}
 async function dropAcc(i){if(base==='db'){try{const q=await store.get(),pat=new RegExp('^'+pre(i)+'(main|m\\d{4}-\\d\\d)$');for(const s of q.docs)if(pat.test(s.id)){await store.doc(s.id).delete();exists.delete(s.id)}}catch{return false}}delete ALL[i];if(base==='local'){lsSave();try{localStorage.removeItem('mizan-v1')}catch{}}return true}
 const pinH=(s,v)=>{const r=rng('fz'+s+v);let o='';for(let i=0;i<4;i++)o+=Math.floor(r()*1e9).toString(36);return o};
@@ -40,8 +40,9 @@ function applyPatch(t,patch){const prev=clean(P());S.log=[...(S.log||[]),{d:toda
 const wk0=()=>weekFrom();
 
 const ACT={
+ lang:langGo,
  motX,
- menu(){open_('كل الأقسام',`<div class="grid" style="--c:130px">${VIEWS.map(v=>`<a class="btn o" style="text-decoration:none" data-a="goto" href="#${v[0]}">${ic(v[2])} ${v[1]}</a>`).join('')}<button class="btn o" data-a="ntOpen">${ic('bell')} الإشعارات</button><button class="btn o" data-a="colors">${ic('palette')} الألوان</button></div>`)},goto(v,e){shut()},
+ menu(){open_('كل الأقسام',`<div class="grid" style="--c:130px">${VIEWS.map(v=>`<a class="btn o" style="text-decoration:none" data-a="goto" href="#${v[0]}">${ic(v[2])} ${v[1]}</a>`).join('')}${WEB?`<button class="btn o" data-a="lang">${EN?'العربية':'English'}</button>`:''}<button class="btn o" data-a="ntOpen">${ic('bell')} الإشعارات</button><button class="btn o" data-a="colors">${ic('palette')} الألوان</button></div>`)},goto(v,e){shut()},
  close:shut,demo(){flush();$('#splash').hidden=true;pid='0';demo();scr='app';shut();V.view='today';V.date=V.anchor=today();render();scrollTo(0,0)},
  exitDemo(){if(base==='load'){S={};D={};pid=null;mode='load';scr='splash';$('#splash').hidden=false;$('#splash').classList.remove('out');return}leave();render();scrollTo(0,0)},
  newP(){if(base==='load')return;if(legacy()&&!people().some(([,x])=>x.S.pin))return ACT.adopt();begin()},
@@ -174,5 +175,5 @@ document.addEventListener('change',e=>{const t=e.target;
  else if(t.dataset.set){const[id,i,j]=t.dataset.set.split(','),v=num(t.value);setDay(V.date,d=>{const w=d.wo=d.wo||{done:false},s=w.sets=w.sets||{},a=s[id]=s[id]||[];while(a.length<=+i)a.push([null,null]);a[+i][+j]=v})}
  else if(t.id==='restore'&&t.files[0])t.files[0].text().then(x=>{const j=JSON.parse(x);if(j.app!=='mizan'||!j.S?.p||typeof j.D!=='object'||Object.keys(j.D).some(d=>!/^\d{4}-\d\d-\d\d$/.test(d)))throw 0;ACT._j=j;askYes('استعادة نسخة',`تحتوي النسخة على ${N(Object.keys(j.D).length)} يوما، وستحل محل بياناتك الحالية.`,'استبدل بياناتي','restore2')}).catch(()=>toast('هذا الملف ليس نسخة صالحة من المنصة'));t.id==='restore'&&(t.value='')});
 {const h=location.hash.slice(1);if(VIEWS.some(v=>v[0]===h))V.view=h}
-{const hot=globalThis.claude?.hot;hot?.snapshot?.(()=>({V,W,step,pid:scr==='app'&&mode!=='demo'?pid:null}));if(hot?.ready)hot.ready(boot);else boot(hot?.data)}
+{const hot=globalThis.claude?.hot;hot?.snapshot?.(()=>({V,W,step,pid:scr==='app'&&mode!=='demo'?pid:null}));if(hot?.ready)hot.ready(boot);else boot(hot?.data||(WEB?langBack():null))}
 let day0=today();setInterval(()=>{if(today()!==day0){if(V.date===day0)V.date=today();day0=today();if(!dlg.open)render(true)}else if(scr==='app'&&V.view==='today'&&S.p&&!dlg.open&&!document.hidden&&!/INPUT|TEXTAREA/.test(document.activeElement?.tagName||''))render(true)},300000);

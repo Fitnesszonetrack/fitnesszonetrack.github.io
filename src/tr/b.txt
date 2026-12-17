@@ -1,0 +1,752 @@
+@1450
+Height in centimeters
+Current weight in kilograms
+Your movement outside exercise
+Goal weight (kg)
+Healthy range for your height is
+Pace
+Balanced
+Faster
+Intensive for four weeks
+% a week
+, about
+How many kilos do you want to lose in 30 days? (optional)
+Your food
+Number of meals
+meals
+No snacks
+With one snack
+With two snacks
+Ramadan mode is on
+Ramadan mode
+Iftar, suhoor and a meal between them
+Exclude what does not suit you
+Based on your preference. This is not enough to manage a food allergy, so always read labels.
+What you have
+We picked a common starting list, so adjust it as you like.
+Your exercise and sleep
+Training days
+One to six days. Three spaced days is a good start.
+Place and equipment
+Home
+Bodyweight
+Home with dumbbells
+Gym
+Machines and weights
+Training focus
+We picked a common start based on sex. Every option trains the whole body.
+Your level
+Beginner
+Less than 6 months
+Intermediate
+6 months to 2 years
+Advanced
+More than 2 years
+Workout length
+Movements you prefer to avoid
+Loading the knee
+Loading the lower back
+Raising the arm overhead
+Workout time
+Wake-up on work days
+@1500
+Wake-up on days off
+A difference of an hour or less is better for your sleep
+Target sleep hours
+hours
+Recommended from age 65: 7 to 8 hours.
+Recommended for adults: 7 to 9 hours.
+Possible goal.
+The fastest plan we calculate for you reaches about
+kg in 30 days. Choose the pace that suits you.
+kg in a month is faster than the platform plans for.
+It needs a deficit of about
+kcal every day, and we do not offer harsh diets.
+The fastest we plan for you: about
+kg in 30 days.
+If you need to lose faster, discuss it with a licensed specialist.
+Enter a name.
+This name is used by another account. Add a surname or number.
+Enter a 4-digit PIN.
+The PINs do not match.
+Choose male or female.
+Enter your age.
+Accounts are for adults aged 18 and over.
+Check the age.
+Enter a height between 120 and 230 cm.
+Enter a weight between 30 and 300 kg.
+Check the body fat.
+Check the waist and neck measurements.
+Check the resting heart rate.
+Enter a goal weight.
+The goal weight must be lower than your current weight.
+The goal weight must be higher than your current weight.
+This weight is below the healthy range for your height. The lowest goal we calculate is
+We do not calculate a weight-loss plan with the condition you chose.
+Choose one to six training days.
+Complete the three times.
+Start at the line and we will map the rest of the track
+Enter your measurements, your goal and the food you have. You get meals in grams, illustrated exercises and sleep times, saved every time you return.
+Create your account
+See an example
+I have a backup
+For adults, for education and general fitness. Not a medical or treatment provider.
+Step
+Calculate my plan
+Recover the data saved in this browser
+Sign in
+PIN
+Forgot PIN
+Create a new account
+Unnamed account
+Saved in your account
+@1550
+Demo
+Accounts
+Change PIN
+Your data and plan
+Quick options
+Iftar and suhoor instead of the usual meals
+Hot weather
++400 ml a day
+Adjust from your log
+When enough data is available
+Arabic digits
+Arabic view only
+Meal times
+Save times
+Calculate them from my sleep
+Calculating your daily needs
+Midpoint of both equations
+Default
+2023 equation
+US National Academies
+Metabolism with activity
+Using the metabolism equation below
+Calculating metabolism
+Default for most people
+Needs a reliable body fat value
+Stop caffeine before bed
+Your previous account data
+Your weight, food and sleep log from before PINs. We move it to this account and then delete the old one. Days already logged here stay as they are.
+Move it to this account
+My data: back up or delete
+Download a backup
+Restore a backup
+Delete this account
+Scientific basis
+Food values are approximate references, and local dishes such as machboos and harees are estimates that vary by recipe. The calorie minimum (1500 for men and 1200 for women, and never below 75% of your needs), the alternative-plan rules and the lighter weeks are precautionary choices by the platform. It is for personal tracking and does not diagnose or treat.
+General estimates for education and fitness, not a medical or dietary prescription.
+Not enough data in this period.
+For personal tracking, not medical advice
+Weekly meal plan
+a day
+Meal
+Time
+Items (ready-to-eat weight)
+Approximate shopping list
+Weights are for ready-to-eat food.
+Exercise and sleep schedule
+min at
+, sleep
+, wake-up
+Daily report
+@1600
+Weekly report
+Monthly report
+Yearly report
+Goal
+Food days logged
+Weight (kg)
+The solid line is your weight trend, dots are weigh-ins, and the dashed line is the planned path.
+Sleep (hours)
+Month
+Item
+other
+Plan status today
+Suggested options:
+(best fit)
+Performance report
+Weight, food, exercise and sleep
+Meal plan
+7 days with shopping
+With illustrations and boxes to record progress
+Save PDF to print
+Full log (CSV)
+To print: save the file, then choose Print from the share menu or a PDF viewer.
+Preparing the preview.
+Weight 12
+Page
+of the report
+Saving is not available in this view. Open the page from claude.ai
+File saved
+This app does not save files. Open the page in a browser
+Could not save. Try again
+Weight kg
+Calorie goal
+Protein g
+Carbs g
+Fat g
+Fiber g
+Water ml
+Workout done
+Sleep hours
+Score %
+Note
+Salem
+Warm-up
+Easy
+Hard effort
+Only a few words
+Easy movement
+Catch your breath
+Cool-down
+You can talk but not sing
+@1650
+Sound on
+Sound off
+Less
+More
+Leave workout
+Done for today?
+You completed
+% of the session
+Leave without saving
+Save and finish later
+Finish and save
+End the session and count it as complete
+Well done
+,
+You finished
+exercises
+sets
+kcal approx.
+Take two minutes to cool down and breathe, and drink some water.
+Rest
+− 15 s
+Start the set now
+Skip rest
++ 15 s
+Resume time
+Pause time
+Next: set
+Next exercise
+Exercise
+Full duration
+Pause
+Finish exercise
+Exercise progress
+Seconds
+Reps
+Last time:
+kg ×
+reps
+Set finished
+You reached your goal. Keep going if you like
+Finish the current exercise first
+Your progress is saved. You will resume where you stopped
+Workout closed
+Walking and running
+Swimming and water
+Ball and racket
+Cycling and machines
+Fitness and flexibility
+Other sports
+New award
+@1700
+min/km
+Duration
+Distance
+km
+Open
+Choose your sport
+Search: walk, swim, padel
+Search for a sport
+Most practiced
+Type my own sport
+Unfinished activity
+, recorded
+before the page closed.
+Resume and count the time away (
+Resume where it stopped
+Save it as it is
+Delete it
+net kcal
+Actual distance (km)
+Update
+kcal burned
+steps
+km by GPS
+km estimated
+Step counter is on
+Count my steps by motion
+Track with GPS
+GPS is on
+Searching for signal
+Keep the screen on while tracking.
+Speed (km/h)
+Slower
+Open workout
+of a goal of
+Route shape
+min,
+estimated
+, climb
+Another sport
+Sport name
+Intensity
+Light: you can talk and sing easily
+Moderate: you can talk but not sing
+Vigorous: only a few words
+Added a route of
+Could not read the route. We need a GPX file with points and times
+Walk slowly for 3 to 5 minutes before speeding up.
+Keep your head up and look 5 meters ahead.
+Bend your elbows and swing your arms with your steps.
+Short quick steps are better than long ones.
+@1750
+Finish with three slow minutes and a calf stretch.
+Choose a lit path, and avoid the heat between 11 and 4 in summer.
+Comfortable shoes, water and light-colored clothes.
+5 to 10 minutes of brisk walking, then an easy jog.
+Land on mid-foot and close to your body.
+Relax your shoulders and hands.
+Beginners: one minute running then two walking, repeated 8 times.
+Increase distance or time gradually from week to week.
+Sharp pain in the knee or leg means stop and rest. Leave a day between runs at first.
+Running shoes in good condition and water.
+5 minutes walking on flat ground.
+Climb with short steps and a slight forward lean.
+Descend slowly with a slight knee bend.
+Place your whole foot on the step or rock.
+Tell someone where you are, come down before sunset and stop if you feel dizzy.
+Shoes with a firm grip, water and a hat.
+Stretch your shoulders, then swim two easy lengths.
+Breathe out underwater and breathe in from the side.
+Keep your body straight and hips near the surface.
+Kick from the hip, not the knee.
+Rest 20 to 30 seconds between lengths at first.
+Do not swim alone, or straight after a large meal or when tired.
+Goggles and drinking water, because you sweat in the pool too.
+Start with slow movements in chest-deep water.
+Keep your core tight.
+Push the water with your whole palm or paddle.
+Increase speed gradually to raise the intensity.
+Wear a life jacket at sea and follow the weather and waves.
+Sunscreen and water.
+10 minutes: jog, then dynamic stretching, then short passes.
+Start at half effort for the first 5 minutes.
+Bend your knees when changing direction and landing.
+Rotate positions and take a short break every 10 to 15 minutes.
+Stop if you twist an ankle or knee, and do not play through pain.
+Shoes that suit the surface, shin guards and water.
+5 minutes of side steps and light shoulder and wrist circles.
+Stand on the balls of your feet with knees bent.
+Move your feet to the ball instead of reaching.
+Hit by turning your torso, not just your wrist.
+In padel, stay close to your partner and move together.
+Relax your grip between shots to protect the elbow, and watch the ball in doubles to protect your eyes.
+A racket of suitable weight, court shoes and water.
+5 to 10 minutes of jogging, light jumps and dynamic stretching.
+Land on both feet with knees bent.
+Stay low on defense.
+Take short breaks between periods.
+Remove rings and watches, and stop if your ankle or finger hurts.
+Court shoes with side support and water.
+5 minutes at light resistance.
+Set the seat so your knee stays slightly bent at the bottom.
+@1800
+Keep a smooth, steady cadence.
+Keep your back straight and shoulders relaxed.
+Always wear a helmet outdoors and use lights at night.
+Helmet and water.
+5 minutes at the lightest resistance.
+Stand or sit tall without leaning on the handles.
+On the rower, push with the legs, then pull with the back, then the arms.
+Raise resistance or speed every two minutes until you reach the right effort.
+Use the safety clip and slow down gradually before stepping off.
+Towel and water.
+5 minutes of general movement, then a light set of each exercise.
+Choose a weight that leaves two or three reps in reserve.
+Control the lowering more than the lift.
+Breathe out on the effort and do not hold your breath.
+Leave a day before training the same muscle again.
+Stop at sharp pain, and ask for a spotter with heavy weights.
+Stable shoes, towel and water.
+3 minutes of marching in place and calf raises.
+Jump low on the balls of your feet.
+Keep elbows close and turn from the wrists.
+Beginners: 20 seconds of work then 40 of rest.
+Avoid jumping with a knee or lower back injury, and choose a soft surface.
+Shoes with a cushioned sole.
+10 minutes: footwork and dynamic shoulder and hip stretches.
+Technique before power.
+Keep your wrist straight when striking.
+Bring your hands back to guard your face after each move.
+Do not spar without a coach and protection, and stop at once after a blow to the head.
+Gloves, wraps and a mouthguard.
+Two minutes of calm breathing and light movement.
+Enter each pose slowly and stop at a comfortable stretch.
+Hold 20 to 30 seconds and breathe.
+Do not bounce or press on the joint.
+Tension is fine, pain is not.
+A mat and comfortable clothes.
+5 minutes of light steps.
+Start with simple steps, then add the arms.
+Land softly on your feet.
+Slow the pace if you cannot talk.
+Clear the space around you and avoid slippery floors.
+Sports shoes and water.
+5 minutes of hip and leg stretches.
+Sit tall with heels down.
+Hold the reins gently.
+Start at a walk, then trot.
+A helmet is essential, and do not ride alone at first.
+A helmet and shoes with a small heel.
+5 to 10 minutes of light movement similar to your sport.
+Start at half effort and build up gradually.
+Watch yourself: at moderate effort you can talk but not sing.
+@1850
+Finish with five easy minutes.
+Stop if you feel sharp pain or dizziness.
+Suitable clothes and water.
+net kcal in 30 minutes for your weight
+Start now
+Warm-up
+Your safety
+What you need
+Do you do it regularly?
+Choose its days to add it to your schedule and calorie needs.
+Duration (minutes)
+Save change
+Add to my schedule
+Exercise log
+Start a workout or sport and it will appear here with time, calories and distance.
+times,
+First step
+First workout or sport
+Ten workouts
+10 times of any activity
+Fifty workouts
+50 times of any activity
+Club 100
+100 times of any activity
+Week streak
+10 minutes of activity every day for 7 days
+Month streak
+10 minutes of activity every day for 30 days
+Active week
+150 cardio minutes in a week
+Five kilometers
+In one walk or run with actual distance
+Ten kilometers
+Multi-sport
+5 different sports
+Regular sleep
+7 nights in a row within your goal
+Water week
+Drinks goal 7 days in a row
+Longest duration
+Most calories
+Farthest distance
+Awards
+Your personal records
+minutes a day
+Steps
+steps a day
+Activity calories
+kcal a day
+g a day
+@1900
+ml a day
+Trends
+Average of the last 28 days against the twelve weeks before.
+, was
+Rising
+Falling
+Steady
+Trends appear after about six weeks of logging and compare your last month with the time before.
+Goal reached
+, estimated from your walks
+Update
+Calories burned
+, steps
+Log an activity to start
+steps
+Your total steps so far
+Example: 5400
+Copy the number from your phone’s health app or your watch. Enter the total, not the increase.
+Calories burned
+Workouts and sports
+Steps outside workouts
+Basal metabolism up to this hour
+Estimated total
+Walks and runs you timed are not counted again as steps. We do not add these calories to your food goal, because it already includes your usual movement and scheduled exercise. All numbers are estimates.
+Fingerprint or face sign-in
+Your phone checks your fingerprint or face and does not send it to the platform. The PIN remains as a fallback.
+Well done, you reached your step goal
+Your steps today:
+Your full day of steps from iPhone
+Your phone counts your steps while the platform is closed. Run the shortcut, then tap the button.
+Paste my phone’s steps
+How do I set up the shortcut?
+Motion sensor not allowed
+Could not start the motion sensor
+No number found on the clipboard. Run the shortcut first
+Your phone did not allow pasting. Type the number in the box
+iPhone steps shortcut
+Set it up once in the Shortcuts app:
+Tap + to create a new shortcut.
+Add Find Health Samples. Choose the type Steps and Start Date is today.
+Add Calculate Statistics and choose Sum.
+Add Copy to Clipboard.
+Name it My Steps, add it to the Home Screen and allow it to read steps.
+Then run My Steps, open the platform and tap Paste my phone’s steps.
+Automatic transfer if you open the platform in Safari
+Instead of copying, add Open URLs and enter this link followed by the sum:
+The platform’s Home Screen icon keeps a separate log from Safari, so use the copy method if you open it from the icon.
+Android has no similar method from the browser, so copy the number from your health app by hand. Action names may differ slightly by phone version.
+Fingerprint sign-in turned off
+You can now sign in with your fingerprint or face
+@1950
+Fingerprint setup was not completed
+Verification was not completed. Use your PIN
+Scheduled sports
+Meals
+Drinking water
+Weighing in
+Time to weigh in
+Time for
+Workout time:
+Drink a cup of water
+Bedtime
+Open
+In 10 minutes
+Close notification
+Notifications
+Turn notifications on or off
+Choose what to be reminded about.
+Notification sound
+When should we remind you?
+Before the time by
+At the exact time
+Meal and exercise reminders are paused along with personalization.
+Try a notification
+Allow device notifications
+When the platform is closed
+Notifications inside the platform work while it is open. To get them on your lock screen when it is closed, add your times to your phone calendar once.
+Add times to phone calendar
+Put them in a new calendar named Fitness Zone Track. To stop them later, delete that calendar from your phone. If you change your times, delete it and add the file again.
+Notifications are off. If you added the times to your phone calendar, delete the Fitness Zone Track calendar there too.
+We will remind you in 10 minutes
+Notifications are on
+Notifications turned off
+This is an example of a workout reminder
+Device notifications allowed
+Not allowed. You can change this in your phone settings
+Location not allowed. We continue with the speed estimate
+Quick log
+Add account
+Account
+All sections
+Privacy
+Terms
+Disclaimer
+General estimates for education and fitness, not a medical prescription.
+All rights reserved
+Change name
+You will sign in with this name next time.
+Registration is closed
+This is a private version and registration is not open to the public until legal requirements are complete. You can view the demo.
+Cancel
+@2000
+=
+=
+=
+=
+=
+=
+estimate
+, carbs
+, fat
+per 100 g
+No item with this name.
+Add it from the label
+Search: chicken, rice, dates
+Search for food
+All groups
+New item from its label
+Weight in grams
+A kitchen scale is more accurate than guessing.
+Add to
+Save and recalculate
+Rest is over
+Colors
+For someone else
+A separate account with its own name and PIN. They do not see yours and you do not see theirs.
+Another account for me
+A second plan or goal under a different name. Switch between your accounts with one tap.
+Your new account
+We will move your weight, plan and everything you logged to this account, then delete the old one.
+Age
+Create account and move my data
+Empty account without moving
+The move was not completed and the old account remains. Try again
+Data moved, but the old account could not be deleted. Try again
+Your previous data was moved
+Forgot PIN
+Enter your registered account details, then choose a new PIN.
+Registered age
+Registered height (cm)
+New PIN
+Save and sign in
+Current PIN
+New PIN (4 digits)
+My accounts
+Sign out
+Your data was moved to your account
+Food item
+Sport
+Added a cup of water
+Your weight today
+Movement:
+@2050
+Play movement
+Pause movement
+Muscles worked
+Breathing:
+Common mistake:
+From beginner level
+From intermediate level
+. Stop if you feel sharp joint pain.
+, your plan is ready
+Data or goal changed
+Settings changed
+Your plan was recalculated
+Logged meal
+Deleted
+No food logged yesterday
+Yesterday’s food copied
+Swap
+From what you have. We rebalance amounts after the swap.
+No alternative in your list for this meal. Add items from My pantry.
+This item does not suit that meal, so we kept the original
+List copied
+Shopping list
+New item
+Copy the values from the product label per 100 g.
+Your usual serving g
+How should the plan use it?
+Logging only
+Protein source
+Fats and nuts
+Save item
+Well done, workout logged
+Sport
+Another sport I type
+Duration in minutes
+When?
+, log it
+, add it to my schedule
+A recurring sport is included in your daily needs and schedule. A one-time activity is logged without raising your food goal, because estimates often run high. Count only actual playing minutes.
+Well done, logged
+Removed from your schedule
+Last night’s sleep
+The night you woke up from
+Fell asleep
+Woke up
+Sleep quality
+Excellent
+Good
+Fair
+Poor
+Bad
+@2100
+Score
+Storing waist, hip and chest is optional and needs separate consent. We use them only to chart changes, and withdrawing consent deletes them.
+I agree, log my measurements
+No thanks
+Measure in the morning with a loose tape, at the same spot each time.
+Waist at the navel
+(cm)
+Applied:
+The previous plan is back
+Back to the equations
+Actual needs applied
+Quick setting changed
+Exercise moved to 8:30 pm after iftar. You can change it
+Times calculated from your sleep
+Needs calculation changed
+Metabolism equation changed
+One moment, preparing the file
+Exercise schedule
+Fitness Zone Track log
+Fitness Zone Track times.ics
+Fitness Zone Track backup
+Delete account
+this person
+This person’s profile and all logs will be deleted permanently. This cannot be undone. Other accounts are not affected. Download a backup first if you may want it.
+Delete permanently
+Deletion was not completed. Try again
+Account deleted
+Not all months were restored. Try again
+Backup restored
+Too many attempts. Wait half a minute.
+Enter the name and 4-digit PIN.
+Wrong name or PIN.
+Enter 4 digits.
+Sign-in attempt with a wrong PIN
+Wrong PIN.
+Admin panel sign-in
+This name is used by another account.
+Enter an age between 18 and 100.
+Moving your data
+Try again
+The move was not completed, and your previous data is unchanged.
+, your data was moved
+Your data was moved. You can delete the old account in Settings
+Enter a name
+This name is used by another account
+The details do not match.
+Enter a new 4-digit PIN.
+The current PIN is wrong.
+PIN changed
+Enter a valid number of steps
+@2150
+Steps saved
+Enter a weight between 30 and 300 kg
+Weight saved
+Saved. This differs a lot from your trend, so check the number
+Enter a valid weight in grams
+Logged
+Enter at least the name and calories.
+Check the values: nutrients cannot exceed 100 g in total, and calories cannot exceed 900.
+The nutrients add up to about
+kcal, far from what you entered. Correct the values, or tap Save again to confirm.
+Item added
+Enter the sport name
+Enter the duration in minutes
+Choose at least one day
+is in your schedule:
+Enter the distance in kilometers
+Distance and calories updated
+(estimated from the closest sport)
+is in your schedule every
+Enter both times
+Check both times, because the duration is
+Check the measurements in centimeters.
+Measurements saved
+Times saved
+Note saved
+Reminder time saved
+An account with this name already exists on this device
+This file is not a valid platform backup
+Period saved
+Retention period
+This will delete
+days older than the new period. This cannot be undone.
+Delete and save
+Saved
+The backup contains
+days and will replace your current data.
+Replace my data

@@ -1,9 +1,9 @@
 /* ===== التقارير: صفحات A4 مرسومة ثم PDF ===== */
 const A4=[1240,1754],FF='"IBM Plex Sans Arabic",Tahoma,sans-serif',FH='Changa,"IBM Plex Sans Arabic",Tahoma,sans-serif';
 class Rep{constructor(t,s){this.t=t;this.s=s;this.pg=[];this.add()}
-  add(){const c=document.createElement('canvas');[c.width,c.height]=A4;const x=this.x=c.getContext('2d');this.pg.push(c);x.fillStyle='#fff';x.fillRect(0,0,...A4);x.direction='rtl';x.textAlign='right';this.T('تقديرات عامة للتثقيف واللياقة، وليست وصفة طبية أو غذائية.',620,1732,{s:18,c:'#62545f',a:'center'});
+  add(){const c=document.createElement('canvas');[c.width,c.height]=A4;const x=this.x=c.getContext('2d');this.pg.push(c);x.fillStyle='#fff';x.fillRect(0,0,...A4);x.direction='rtl';x.textAlign='right';
     if(this.pg.length===1){x.fillStyle=TH.m;x.fillRect(0,0,1240,190);this.T(this.t,1160,90,{s:44,b:700,c:'#fff',h:1});this.T(this.s,1160,145,{s:26,c:'#ffe3dd'});this.T('Fitness Zone Track',80,92,{s:34,h:1,c:TH.a,a:'left',b:700});this.y=240}else{x.fillStyle=TH.m;x.fillRect(0,0,1240,18);this.y=80}}
-  T(s,x,y,o={}){if(isF())s=femT(String(s));const c=this.x;c.font=`${o.b||400} ${o.s||24}px ${o.h?FH:FF}`;c.fillStyle=o.c||'#1d1420';c.textAlign=o.a||'right';c.fillText(s,x,y)}
+  T(s,x,y,o={}){s=nmS(isF()?femT(String(s)):String(s));const c=this.x;c.font=`${o.b||400} ${o.s||24}px ${o.h?FH:FF}`;c.fillStyle=o.c||'#1d1420';c.textAlign=o.a||'right';c.fillText(s,x,y)}
   wrap(s,w,o={}){const c=this.x;c.font=`${o.b||400} ${o.s||24}px ${FF}`;const r=[];let l='';for(const k of String(s).split(' ')){if(l&&c.measureText(l+' '+k).width>w){r.push(l);l=k}else l=l?l+' '+k:k}r.push(l);return r}
   need(h){if(this.y+h>1670)this.add()}
   h2(s,n=110){this.need(n);this.y+=22;this.T(s,1160,this.y+20,{s:32,b:700,h:1});this.y+=48}

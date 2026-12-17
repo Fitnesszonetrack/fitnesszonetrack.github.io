@@ -6,4 +6,4 @@ const PRE=[[/أبعد الشاشات/g,'أبعدي الشاشات'],[/أمل ل�
 const isF=()=>(S?.p?.sex||W?.sex)==='f';
 const femT=t=>{if(!/[\u0621-\u064a]/.test(t))return t;for(const[a,b]of PRE)t=t.replace(a,b);return t.replace(FR,(_,w,v,o)=>(w||'')+FM[v]+(o||'')).replace(/\u0001/g,'توقف النفس').replace(/\u0002/g,'تنفس هادئ')};
 /* على نصوص الواجهة فقط: لا تُمس ملاحظات المستخدم ولا الأسماء المعلّمة */
-const fem=h=>isF()?h.replace(/(<textarea[\s\S]*?<\/textarea>|<bdi data-u>[\s\S]*?<\/bdi>)|>([^<]+)(?=<)/g,(m,k,t)=>k||'>'+femT(t)).replace(/placeholder="([^"]*)"/g,(_,t)=>`placeholder="${femT(t)}"`):h;
+const femH=h=>isF()?h.replace(/(<textarea[\s\S]*?<\/textarea>|<bdi data-u>[\s\S]*?<\/bdi>)|>([^<]+)(?=<)/g,(m,k,t)=>k||'>'+femT(t)).replace(/placeholder="([^"]*)"/g,(_,t)=>`placeholder="${femT(t)}"`):h;
