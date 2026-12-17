@@ -1,7 +1,7 @@
 import re,json,sys
 sys.path.insert(0,'/home/claude')
 import ext,lang
-T=dict(lang.T);X={'اللغة':'Language','العربية':'=','شعار Fitness Zone Track تحيط به أيقونات الغذاء والتمرين والنوم والماء':'Fitness Zone Track logo'}
+T=dict(lang.T);X={'تمارين منزلية':'Home exercises','بلا أدوات':'No equipment','تمارين الدمبل':'Dumbbell exercises','في البيت أو النادي':'At home or the gym','أجهزة النادي':'Gym machines','كل التمارين':'All exercises','أين تتمرن؟':'Where do you train?','تغيير مكان التمرين':'Training place changed','تمارينك الآن منزلية بلا أدوات':'Your workouts are now at home with no equipment','تمارينك الآن في البيت مع دمبل':'Your workouts are now at home with dumbbells','تمارينك الآن في النادي':'Your workouts are now at the gym','اللغة':'Language','العربية':'=','شعار Fitness Zone Track تحيط به أيقونات الغذاء والتمرين والنوم والماء':'Fitness Zone Track logo'}
 ORDER='data engine quotes fem lang look fig legal recipes app1 app2 app3 app4 player sport guide steps device notify app5'.split()
 def src(f):
     s=open(f'/home/claude/src/{f}.js').read()
