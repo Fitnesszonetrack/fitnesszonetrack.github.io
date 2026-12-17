@@ -32,7 +32,7 @@ function parseGPX(t){const x=new DOMParser().parseFromString(t,'application/xml'
   const min=(mv||(p.at(-1).t-p[0].t)/1000)/60;if(km<.05||min<.5||min>1440)throw 0;const st=Math.ceil(p.length/70),z=p.filter((_,i)=>i%st===0||i===p.length-1),c=Math.cos(p[0].a*R),X=z.map(q=>q.o*c),Y=z.map(q=>-q.a),mx=Math.min(...X),my=Math.min(...Y),sc=96/Math.max(Math.max(...X)-mx,Math.max(...Y)-my,1e-9);
   return{km,min,g,d:iso(new Date(p[0].t)),rt:z.map((_,i)=>Math.round((X[i]-mx)*sc+2)+','+Math.round((Y[i]-my)*sc+2)).join(' ')}}
 const rtSvg=r=>/^[\d, ]+$/.test(r||'')?`<svg viewBox="0 0 100 100" class="rt" role="img" aria-label="شكل المسار"><polyline points="${r}" fill="none" stroke="var(--m)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></svg>`:'';
-const actSub=a=>`${N(a.min)} دقيقة، ${N(a.k)} سعرة${a.km?`، ${N(a.km,2)} كم${a.est?' تقديرا':''}${/^(walk|brisk|vbrisk|jog|run|hike)/.test(a.id)?'، '+pace(a.km,a.min):''}`:''}${a.g>=5?`، صعود ${N(a.g)} م`:''}`;
+const actSub=a=>`${N(a.min)} دقيقة، ${N(a.k)} سعرة${a.ne?`، ${N(a.ne)} تمارين`:''}${a.km?`، ${N(a.km,2)} كم${a.est?' تقديرا':''}${/^(walk|brisk|vbrisk|jog|run|hike)/.test(a.id)?'، '+pace(a.km,a.min):''}`:''}${a.g>=5?`، صعود ${N(a.g)} م`:''}`;
 const SACT={
  sport(){if(mode==='load')return;sportDlg()},spGo(v){const a=sport0(v);if(a)spInfo(a)},
  spSch(k){const x=(P().sports||[]).find(y=>y.k===k);if(x)openSp(x,k)},

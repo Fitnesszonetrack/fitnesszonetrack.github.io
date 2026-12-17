@@ -1,13 +1,13 @@
 import re,json,sys
 sys.path.insert(0,'/home/claude')
 import ext,lang
-T=dict(lang.T);X={'تمارين منزلية':'Home exercises','بلا أدوات':'No equipment','تمارين الدمبل':'Dumbbell exercises','في البيت أو النادي':'At home or the gym','أجهزة النادي':'Gym machines','كل التمارين':'All exercises','أين تتمرن؟':'Where do you train?','تغيير مكان التمرين':'Training place changed','تمارينك الآن منزلية بلا أدوات':'Your workouts are now at home with no equipment','تمارينك الآن في البيت مع دمبل':'Your workouts are now at home with dumbbells','تمارينك الآن في النادي':'Your workouts are now at the gym','اللغة':'Language','العربية':'=','شعار Fitness Zone Track تحيط به أيقونات الغذاء والتمرين والنوم والماء':'Fitness Zone Track logo'}
-ORDER='data engine quotes fem lang look fig legal recipes app1 app2 app3 app4 player sport guide steps device notify app5'.split()
+T=dict(lang.T);X={'أمس،':'Yesterday,','، أنجزتها':', done','، لم تُسجل بعد':', not logged yet','الإشعارات مغلقة. يمكنك تشغيلها من الإعدادات.':'Notifications are off. You can turn them on in Settings.','مسح الرسائل':'Clear messages','لا توجد رسائل جديدة.':'No new messages.','القادم اليوم':'Coming up today','const p=P(),hold=/بالثواني/.test(e.how),r=':'const p=P(),hold=/in seconds/i.test(e.how),r=','تمارين مختارة':'Chosen exercises','ابدأ جلسة منزلية الآن':'Start a home session now','ابدأ جلسة دمبل الآن':'Start a dumbbell session now','ابدأ جلسة نادي الآن':'Start a gym session now','ابدأ جلسة كاملة الآن':'Start a full session now','تمارين للجسم كله، نحو':'exercises for the whole body, about','دقيقة، بمؤقت وراحة بين المجموعات.':'min, with a timer and rest between sets.','ابدأ الجلسة':'Start session','أو اضغط + على التمارين التي تريدها، ثم ابدأ بها وحدها.':'Or tap + on the exercises you want, then start only those.','اخترت':'Chosen:','ابدأ بها':'Start these','مسح':'Clear','أضف إلى جلستي':'Add to my session','const FRN=':'=','تمارين منزلية':'Home exercises','بلا أدوات':'No equipment','تمارين الدمبل':'Dumbbell exercises','في البيت أو النادي':'At home or the gym','أجهزة النادي':'Gym machines','كل التمارين':'All exercises','أين تتمرن؟':'Where do you train?','تغيير مكان التمرين':'Training place changed','تمارينك الآن منزلية بلا أدوات':'Your workouts are now at home with no equipment','تمارينك الآن في البيت مع دمبل':'Your workouts are now at home with dumbbells','تمارينك الآن في النادي':'Your workouts are now at the gym','اللغة':'Language','العربية':'=','شعار Fitness Zone Track تحيط به أيقونات الغذاء والتمرين والنوم والماء':'Fitness Zone Track logo'}
+ORDER='data engine quotes fem lang look fig legal recipes app1 app2 app3 app4 player free sport guide steps device notify app5'.split()
 def src(f):
     s=open(f'/home/claude/src/{f}.js').read()
     return re.sub(r'(?m)^.*module\.exports.*$','',s) if f in('data','engine') else s
 miss=[]
-OV={'app3':{'متوسط البروتين':'Average protein'},'app4':{'متوسط البروتين':'Average protein'},'steps':{'خطوات':'Steps:'},'player':{'أنهيت المجموعة':'Finished set'},'engine':{}}
+OV={'app3':{'متوسط البروتين':'Average protein'},'app4':{'متوسط البروتين':'Average protein'},'steps':{'خطوات':'Steps:'},'player':{'أنهيت المجموعة':'Finished set'},'engine':{},'free':{'تمارين':'exercises'}}
 def tr(s,f=''):
     def r(m):
         x=m[0];k=x.strip();v=OV.get(f,{}).get(k,X.get(k,T.get(k)))
@@ -21,7 +21,8 @@ for k,f in lang.S:
     if f=='data':names[k]=T[k]
 i0=[i for i,(k,f) in enumerate(lang.S)]
 keep=set(k for k,_ in lang.S[0:130])|set(k for k,_ in lang.S[254:309])|{x for x in('مشي','جري','سباحة','كرة قدم','بادل','دراجة','رقص لياقة')}
-keep|={k for k,_ in lang.S[392:404]}
+keep|={k for k,_ in lang.S[392:404]}|{k for k,_ in lang.S[139:254] if '.' not in k and len(k)<45}
+for k in('تمارين منزلية','تمارين الدمبل','أجهزة النادي','تمارين مختارة'):T[k]=X[k];keep.add(k)
 nm={}
 for k in keep:
     v=T.get(k)
